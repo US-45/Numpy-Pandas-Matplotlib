@@ -1,0 +1,49 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data Science specific
+*.pkl
+*.h5
+*.joblib
+*.log
+*.model
+*.weights
+
+# Plot outputs
+*.png
+*.pdf
+*.svg
+*.eps
+
+
+# Misc
+.env
+.pytest_cache/
